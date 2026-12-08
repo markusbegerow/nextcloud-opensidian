@@ -174,7 +174,6 @@ class ApiController extends Controller {
                     'stream'   => false,
                 ]),
                 'timeout' => 60,
-                'verify'  => false,
             ]);
             $data = json_decode($response->getBody(), true);
             return new DataResponse($data ?? []);

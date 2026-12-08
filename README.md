@@ -36,13 +36,28 @@
 1. Clone or download this repository into your Nextcloud `custom_apps/` directory:
    ```bash
    cd /path/to/nextcloud/custom_apps
-   git clone https://github.com/markusbegerow/nextcloud-opensidian nextcloud-opensidian
+   git clone https://github.com/markusbegerow/nextcloud-opensidian opensidian
    ```
-2. Enable the app:
+   The folder must be named `opensidian` (the app ID).
+2. Build the frontend (requires Node.js and npm):
+   ```bash
+   cd opensidian/js
+   npm ci
+   npm run build
+   ```
+3. Enable the app:
    ```bash
    php occ app:enable opensidian
    ```
-3. Open the **Opensidian** entry in the Nextcloud navigation bar.
+4. Open the **Opensidian** entry in the Nextcloud navigation bar.
+
+### Self-signed certificates
+
+The AI chat verifies TLS certificates. If your LLM server uses a self-signed certificate or a private CA, import it into Nextcloud:
+
+```bash
+php occ security:certificates:import /path/to/certificate.crt
+```
 
 ---
 
