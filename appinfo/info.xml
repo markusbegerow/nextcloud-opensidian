@@ -15,7 +15,7 @@
         - Light / dark theme, adjustable font size, auto-save
     ]]></description>
     <version>1.0.0</version>
-    <licence>gpl</licence>
+    <licence>agpl</licence>
     <author mail="mail@markus-begerow.de">Markus Begerow</author>
     <namespace>Opensidian</namespace>
     <category>office</category>
